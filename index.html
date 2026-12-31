@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Page identity and search previews -->
+  <title>Sany Singh | Affordability++ &amp; Risk--</title>
+  <meta name="description" content="Sany Singh, Web Developer &amp; Digital Creator. Explore clean, responsive and affordable website-building services through Affordability++ &amp; Risk--.">
+  <meta name="theme-color" content="#101010">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sany Singh | Affordability++ &amp; Risk--">
+  <meta property="og:description" content="Sany Singh, Web Developer &amp; Digital Creator. Explore clean, responsive and affordable website-building services through Affordability++ &amp; Risk--.">
+  <meta property="og:site_name" content="Affordability++ &amp; Risk--">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Fonts: two families, limited weights -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+
+  <!-- Styles and behaviour -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ======================================================================
+       1. HEADER AND NAVIGATION
+       Replace the WhatsApp link in this file when the number changes.
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+
+      <a class="brand" href="#home" aria-label="Affordability++ &amp; Risk--, back to top">
+        <span class="brand__name" aria-hidden="true">Affordability<span class="brand__token">++</span> &amp; Risk<span class="brand__token">--</span></span>
+      </a>
+
+      <!-- Desktop navigation -->
+      <div class="header__nav">
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#services">Services</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--primary btn--small" href="https://wa.me/916289102797?text=Hi%20Sany%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">
+          Get in Touch
+          <span class="icon icon--arrow" aria-hidden="true"></span>
+          <span class="sr-only">(opens WhatsApp in a new tab)</span>
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+      </button>
+
+      <!-- Mobile navigation: shown and hidden by script.js -->
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link" href="#home">Home</a></li>
+          <li><a class="mobile-menu__link" href="#about">About</a></li>
+          <li><a class="mobile-menu__link" href="#services">Services</a></li>
+          <li><a class="mobile-menu__link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary mobile-menu__cta" href="https://wa.me/916289102797?text=Hi%20Sany%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">
+          Get in Touch
+          <span class="icon icon--arrow" aria-hidden="true"></span>
+          <span class="sr-only">(opens WhatsApp in a new tab)</span>
+        </a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ====================================================================
+         2. HERO INTRODUCTION
+         ==================================================================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+
+        <!-- Left column: identity and primary actions -->
+        <div class="hero__copy">
+          <p class="hero__intro">Hey, I'm</p>
+
+          <h1 class="hero__title" id="hero-title">Sany Singh</h1>
+
+          <p class="hero__role">Web Developer <span class="hero__role-sep" aria-hidden="true">&amp;</span> Digital Creator</p>
+
+          <p class="hero__tagline">Make life Short and Story.</p>
+
+          <p class="hero__desc">
+            I build clean, modern and responsive websites with a focus on simplicity, affordability and functionality.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="https://wa.me/916289102797?text=Hi%20Sany%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">
+              Let's Work Together
+              <span class="icon icon--arrow" aria-hidden="true"></span>
+              <span class="sr-only">(opens WhatsApp in a new tab)</span>
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/Chote-Maharaj" target="_blank" rel="noopener noreferrer">
+              <span class="icon icon--github" aria-hidden="true"></span>
+              Explore My GitHub
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </div>
+
+          <!-- Icon-only links keep accessible names; the next section repeats every platform in text -->
+          <nav class="hero__socials" aria-label="Social profiles">
+            <span class="hero__socials-label">Find me on</span>
+            <a class="icon-link" href="https://github.com/Chote-Maharaj" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
+              <span class="icon icon--github" aria-hidden="true"></span>
+            </a>
+            <a class="icon-link" href="https://www.instagram.com/chotemaharaj_77/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile (opens in a new tab)">
+              <span class="icon icon--instagram" aria-hidden="true"></span>
+            </a>
+            <a class="icon-link" href="https://wa.me/916289102797?text=Hi%20Sany%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer" aria-label="Contact Sany on WhatsApp (opens in a new tab)">
+              <span class="icon icon--whatsapp" aria-hidden="true"></span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Right column: typographic brand composition (no photograph, CSS only) -->
+        <div class="brand-stage" role="img" aria-label="Affordability++ and Risk--. Clean, responsive and affordable websites.">
+          <div class="brand-stage__top" aria-hidden="true">
+            <span class="brand-stage__kicker">Web development / Digital creation</span>
+            <span class="brand-stage__code">++ / --</span>
+          </div>
+
+          <div class="brand-stage__word" aria-hidden="true">
+            <span class="brand-stage__line">Affordability<span class="brand-stage__token">++</span></span>
+            <span class="brand-stage__line"><span class="brand-stage__amp">&amp;</span> Risk<span class="brand-stage__token">--</span></span>
+          </div>
+
+          <div class="brand-stage__foot" aria-hidden="true">
+            <span>Clean</span>
+            <span>Responsive</span>
+            <span>Affordable</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. SOCIAL CONNECTIONS
+         ==================================================================== -->
+    <section class="connect" id="connect" aria-labelledby="connect-title">
+      <div class="container">
+        <div class="connect__grid">
+
+          <div class="connect__intro">
+            <p class="eyebrow"><span class="eyebrow__token" aria-hidden="true">//</span> Social Connections</p>
+            <h2 class="connect__title" id="connect-title">Find me online.</h2>
+          </div>
+
+          <div class="connect__links">
+            <a class="connect-link" href="https://github.com/Chote-Maharaj" target="_blank" rel="noopener noreferrer">
+              <span class="connect-link__icon"><span class="icon icon--github" aria-hidden="true"></span></span>
+              <span class="connect-link__text">
+                <span class="connect-link__name">GitHub</span>
+                <span class="connect-link__desc">Explore my development work.</span>
+                <span class="sr-only">(opens in a new tab)</span>
+              </span>
+              <span class="icon icon--arrow connect-link__arrow" aria-hidden="true"></span>
+            </a>
+
+            <a class="connect-link" href="https://www.instagram.com/chotemaharaj_77/" target="_blank" rel="noopener noreferrer">
+              <span class="connect-link__icon"><span class="icon icon--instagram" aria-hidden="true"></span></span>
+              <span class="connect-link__text">
+                <span class="connect-link__name">Instagram</span>
+                <span class="connect-link__desc">Connect with me on Instagram.</span>
+                <span class="sr-only">(opens in a new tab)</span>
+              </span>
+              <span class="icon icon--arrow connect-link__arrow" aria-hidden="true"></span>
+            </a>
+
+            <a class="connect-link" href="https://wa.me/916289102797?text=Hi%20Sany%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">
+              <span class="connect-link__icon"><span class="icon icon--whatsapp" aria-hidden="true"></span></span>
+              <span class="connect-link__text">
+                <span class="connect-link__name">WhatsApp</span>
+                <span class="connect-link__desc">Contact me directly.</span>
+                <span class="sr-only">(opens in a new tab)</span>
+              </span>
+              <span class="icon icon--arrow connect-link__arrow" aria-hidden="true"></span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. ABOUT ME
+         ==================================================================== -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+
+        <div class="about__lead">
+          <p class="eyebrow"><span class="eyebrow__token" aria-hidden="true">//</span> Behind the Work</p>
+          <h2 class="section-title about__title" id="about-title">
+            <span class="about__title-line">Building Digital</span>
+            <span class="about__title-line">Experiences</span>
+            <span class="about__title-line about__title-line--muted">with Purpose.</span>
+          </h2>
+        </div>
+
+        <div class="about__body">
+          <p>
+            I'm <strong>Sany Singh</strong>, a Web Developer &amp; Digital Creator focused on creating clean, functional and accessible websites. My approach combines modern design with practical technology to build digital experiences that are easy to use and visually engaging.
+          </p>
+          <p>
+            Through <span class="brand-inline">Affordability<span class="brand-inline__token">++</span> &amp; Risk<span class="brand-inline__token">--</span></span>, my goal is to make website development approachable, affordable and straightforward.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. WEBSITE BUILDING SERVICE
+         ==================================================================== -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="container services__grid">
+
+        <div class="services__lead">
+          <p class="eyebrow"><span class="eyebrow__token" aria-hidden="true">//</span> What I Do</p>
+          <h2 class="section-title services__title" id="services-title">Website <span class="text-accent">Building</span></h2>
+          <p class="services__text">
+            Clean, responsive and modern websites designed around your requirements, with a focus on usability, simplicity and affordability.
+          </p>
+          <a class="btn btn--primary" href="https://wa.me/916289102797?text=Hi%20Sany%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">
+            <span class="icon icon--whatsapp" aria-hidden="true"></span>
+            Discuss Your Website
+            <span class="icon icon--arrow" aria-hidden="true"></span>
+            <span class="sr-only">(opens WhatsApp in a new tab)</span>
+          </a>
+        </div>
+
+        <ul class="services__list" aria-label="Website characteristics">
+          <li class="feature">
+            <span class="feature__num" aria-hidden="true">01</span>
+            <span class="feature__text">Responsive website design.</span>
+          </li>
+          <li class="feature">
+            <span class="feature__num" aria-hidden="true">02</span>
+            <span class="feature__text">Mobile and desktop compatibility.</span>
+          </li>
+          <li class="feature">
+            <span class="feature__num" aria-hidden="true">03</span>
+            <span class="feature__text">Clean and modern layouts.</span>
+          </li>
+          <li class="feature">
+            <span class="feature__num" aria-hidden="true">04</span>
+            <span class="feature__text">Lightweight website structure.</span>
+          </li>
+          <li class="feature">
+            <span class="feature__num" aria-hidden="true">05</span>
+            <span class="feature__text">Clear navigation.</span>
+          </li>
+          <li class="feature">
+            <span class="feature__num" aria-hidden="true">06</span>
+            <span class="feature__text">Easy contact integration.</span>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. CONTACT
+         ==================================================================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+
+        <div class="contact__copy">
+          <p class="eyebrow eyebrow--on-accent"><span class="eyebrow__token" aria-hidden="true">//</span> Get in Touch</p>
+          <h2 class="contact__title" id="contact-title">
+            <span>Let's Build</span>
+            <span>Something.</span>
+          </h2>
+          <p class="contact__text">
+            Have a website idea or want to discuss a project? Feel free to connect with me.
+          </p>
+        </div>
+
+        <div class="contact__actions">
+          <a class="btn btn--dark btn--large" href="https://wa.me/916289102797?text=Hi%20Sany%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">
+            <span class="icon icon--whatsapp" aria-hidden="true"></span>
+            Chat on WhatsApp
+            <span class="icon icon--arrow" aria-hidden="true"></span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+
+          <p class="contact__socials">
+            <span>Also on</span>
+            <a class="contact__social-link" href="https://www.instagram.com/chotemaharaj_77/" target="_blank" rel="noopener noreferrer">
+              Instagram
+              <span class="icon icon--arrow" aria-hidden="true"></span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+            <span aria-hidden="true">and</span>
+            <a class="contact__social-link" href="https://github.com/Chote-Maharaj" target="_blank" rel="noopener noreferrer">
+              GitHub
+              <span class="icon icon--arrow" aria-hidden="true"></span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       7. FOOTER
+       ====================================================================== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__main">
+        <div class="footer__identity">
+          <a class="brand brand--footer" href="#home" aria-label="Affordability++ &amp; Risk--, back to top">
+            <span class="brand__name" aria-hidden="true">Affordability<span class="brand__token">++</span> &amp; Risk<span class="brand__token">--</span></span>
+          </a>
+          <p class="footer__byline">
+            Sany Singh <span class="footer__sep" aria-hidden="true">|</span> Web Developer &amp; Digital Creator
+          </p>
+        </div>
+
+        <nav class="footer__social" aria-label="Social links">
+          <a href="https://github.com/Chote-Maharaj" target="_blank" rel="noopener noreferrer">
+            <span class="icon icon--github" aria-hidden="true"></span>
+            GitHub
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+          <a href="https://www.instagram.com/chotemaharaj_77/" target="_blank" rel="noopener noreferrer">
+            <span class="icon icon--instagram" aria-hidden="true"></span>
+            Instagram
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+          <a href="https://wa.me/916289102797?text=Hi%20Sany%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">
+            <span class="icon icon--whatsapp" aria-hidden="true"></span>
+            WhatsApp
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="footer__base">
+        <p>Copyright &copy; <span id="year">2026</span> <span class="footer__brand-copy">Affordability<span class="brand__token">++</span> &amp; Risk<span class="brand__token">--</span>.</span></p>
+        <a class="footer__top" href="#home">Back to top <span aria-hidden="true">&uarr;</span></a>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
