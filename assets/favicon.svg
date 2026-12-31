@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Affordability++ and Risk--">
+  <rect width="64" height="64" rx="14" fill="#101010"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#303030" stroke-width="1.5"/>
+  <g fill="none" stroke="#FF6B00" stroke-width="5" stroke-linecap="round">
+    <path d="M14 21h10M19 16v10"/>
+    <path d="M40 21h10M45 16v10"/>
+  </g>
+  <g fill="none" stroke="#F5F5F5" stroke-width="5" stroke-linecap="round">
+    <path d="M14 43h10"/>
+    <path d="M40 43h10"/>
+  </g>
+</svg>
